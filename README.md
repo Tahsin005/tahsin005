@@ -8,8 +8,6 @@
   <img src="https://github.com/Tahsin005/tahsin005/blob/main/assets/github-banner.jpeg" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C4390,100:945acb&height=160&section=header&text=Assalamu%20Alaikum,%20I'm%20MD.%20Tahsin%20Ferdous&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%"/>
-
 <div align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=5C4390&size=25&center=true&vCenter=true&width=1000&lines=Full+Stack+Engineer;Competitive+Programmer;ICPC+Dhaka+'24+'25+Contestant;Pupil+at+Codeforces;★★★+at+Codechef" alt="Typing SVG">
