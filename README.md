@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github.com/Tahsin005/tahsin005/blob/main/assets/linkedin-banner-2.png" />
+  <img src="https://github.com/Tahsin005/tahsin005/blob/main/assets/github-banner.jpeg" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C4390,100:945acb&height=160&section=header&text=Assalamu%20Alaikum,%20I'm%20MD.%20Tahsin%20Ferdous&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%"/>
