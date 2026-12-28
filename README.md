@@ -10,23 +10,12 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=tahsin005&color=945acb&style=for-the-badge&label=PROFILE+VIEWS" />
-</div>
-
-<p align="center">
-  <img src="https://monochrome-emojis.vercel.app/emoji?person_computer=purple" width="20" height="20" align="top"/> Full Stack Engineer
-  &nbsp;|&nbsp;
-  <img src="https://monochrome-emojis.vercel.app/emoji?target=purple" width="20" height="20" align="top"/> Problem Solver
-  &nbsp;|&nbsp;
-  <img src="https://monochrome-emojis.vercel.app/lucid?puzzle=purple" width="20" height="20" align="texttop"/> Speed Cuber
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:5C4390,100:945acb&height=3&width=1000" width="100%"/>
 
 ## <img src="https://monochrome-emojis.vercel.app/emoji?person_handrise=purple" width="25" height="25" align="top"/> About Me
 
-- <img src="https://monochrome-emojis.vercel.app/emoji?graduation_cap=purple" width="20" height="20" align="absmiddle"/> **B.Sc in Computer Science & Engineering** at **City University, Bangladesh**
+- <img src="https://monochrome-emojis.vercel.app/emoji?graduation_cap=purple" width="20" height="20" align="absmiddle"/> Studied **Computer Science & Engineering** at **City University, Bangladesh** (2022–2025)
 - <img src="https://monochrome-emojis.vercel.app/emoji?briefcase=purple" width="20" height="20" align="absmiddle"/> Worked as a **Junior Software Engineer** at **AffPilot** — building scalable AI SaaS platforms with Go, Django, React & PostgreSQL
 - <img src="https://monochrome-emojis.vercel.app/emoji?trophy=purple" width="20" height="20" align="absmiddle"/> **ICPC Dhaka Regional '24 & '25** Onsite Contestant | Codeforces **Pupil** | CodeChef **3-Star** | Solved **2000+** problems across platforms
 - <img src="https://monochrome-emojis.vercel.app/emoji?telescope=purple" width="20" height="20" align="absmiddle"/> Passionate about crafting robust, scalable systems and diving deep into the fundamentals of Computer Science
