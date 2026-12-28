@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github.com/Tahsin005/tahsin005/blob/main/assets/github-banner.jpeg" />
+  <img src="https://raw.githubusercontent.com/Tahsin005/tahsin005/main/assets/banner-rubik-circuit.svg" alt="MD. Tahsin Ferdous" width="100%" />
 </div>
 
 <div align="center">
